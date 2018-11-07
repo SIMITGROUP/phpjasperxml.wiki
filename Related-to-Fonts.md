@@ -9,4 +9,4 @@ PHPJasperxml Supported font listed in phpjasperxml/tcpdf/fonts
 |Japanese|preg_match("/\p{Katakana}+/u", $utfstring)|cid0jp|
 |Korean|preg_match("/\p{Hangul}+/u", $utfstring)|cid0kr|
 
-3. To avoid rendering engine swap the font, at Jasper Report Studio, Select Font, Advance, define __PDF Font Name__
+3. To avoid rendering engine swap the font, at Jasper Report Studio, Select text field, properties, Advanced, __PDF Font Name__, define desire font. Once define here the engine will not convert the to others font
