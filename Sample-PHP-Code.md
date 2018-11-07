@@ -1,4 +1,4 @@
-
+Render pdf is very easy, below is the source code.
 ```php
 <?php
 
@@ -16,3 +16,9 @@ $PHPJasperXML->outpage('I');
 //$PHPJasperXML->outpage('D');  
 //$PHPJasperXML->outpage('f','/tmp/sample.pdf');  
 ```
+
+You shall avoid:
+1. No any string written by echo.
+2. You shall not leave white space before `<?php`, or `?>`
+3. in fact, we not recommend implement '?>' cause sometimes white space cause pdf cannot render correctly.
+4. When you include several files, ensure others file comply clause 1-3.
