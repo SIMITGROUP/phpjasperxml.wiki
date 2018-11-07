@@ -5,3 +5,6 @@ PHPJasperxml Supported font listed in <phpjasperxml>/tcpdf/fonts
 
 |Language|Condition|Swich To|
 |---|---|---|
+|Chinese|preg_match("/\p{Han}+/u", $utfstring)|cid0cs|
+|Japanese|preg_match("/\p{Katakana}+/u", $utfstring)|cid0jp|
+|Korean|preg_match("/\p{Hangul}+/u", $utfstring)|cid0kr|
