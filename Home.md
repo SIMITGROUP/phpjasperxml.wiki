@@ -5,6 +5,6 @@ PHPJasperXML is wysiwyg pdf rendering library written in php. It read .jrxml fil
 2. How to use this library
 3. Limitation
 4. Dependency
-5. Related to Fonts
+5. [Related to Fonts](/.Related-to-Fonts)
 
 Functions
