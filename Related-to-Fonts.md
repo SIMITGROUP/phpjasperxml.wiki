@@ -21,4 +21,4 @@ After you add the font, if you feel the font is useful may send pull request to 
 
 
 ## My PDF File Is Huge!
-If you use a font which is not inside the phpjasperxml/tcpdf/fonts, it will borrow ttf font from operating system, however add the TTF font drastically increase the pdf size. You can use refer 'Add TTF Fonts' to make phpjasperxml suppor the specific font you wish to us.
+If you use a font which is not inside the phpjasperxml/tcpdf/fonts, it will borrow ttf font from operating system, however add the TTF font drastically increase the pdf size. You can use refer 'Add TTF Fonts' to make phpjasperxml suppor the specific font you wish to use.
