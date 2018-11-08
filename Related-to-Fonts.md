@@ -10,3 +10,11 @@ PHPJasperxml Supported font listed in phpjasperxml/tcpdf/fonts
 |Korean|preg_match("/\p{Hangul}+/u", $utfstring)|cid0kr|
 
 3. To avoid rendering engine swap the font, at Jasper Report Studio, Select text field, properties, Advanced, __PDF Font Name__, define desire font. Once define here the engine will not convert the to others font
+
+## Add TTF Fonts
+1. run below command 
+```
+cd __phpjasperxml__/tcpdf/tools/tcpdf6/tools
+./tcpdf_addfont.php -b -t TrueTypeUnicode -f 33 -i /path/to/your/ttffont.ttf
+```
+After you add the font, if you feel the font is useful may send pull request to us
