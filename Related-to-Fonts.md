@@ -14,10 +14,10 @@ PHPJasperxml Supported font listed in phpjasperxml/tcpdf/fonts
 ## Add TTF Fonts
 1. run below command 
 ```
-cd __phpjasperxml__/tcpdf/tools/tcpdf6/tools
+cd <phpjasperxml>/tcpdf/tools/tcpdf6/tools
 ./tcpdf_addfont.php -b -t TrueTypeUnicode -f 33 -i /path/to/your/ttffont.ttf
 ```
-After you add the font, if you feel the font is useful may send pull request to us
+It will generate required font file. You can verify new font file exists in font folder. If it appear in tools folder, you can copy them to <phpjasperxml>/tcpdf/fonts. After you add the font, if you feel the font is useful may send pull request to us
 
 
 ## My PDF File Is Huge!
