@@ -17,8 +17,8 @@ PHPJasperxml Supported font listed in phpjasperxml/tcpdf/fonts
 cd <phpjasperxml>/tcpdf/tools/tcpdf6/tools
 ./tcpdf_addfont.php -b -t TrueTypeUnicode -f 33 -i /path/to/your/ttffont.ttf
 ```
-It will generate required font file. You can verify new font file exists in font folder. If it appear in tools folder, you can copy them to <phpjasperxml>/tcpdf/fonts. After you add the font, if you feel the font is useful may send pull request to us
+It will generate required font file. You can verify new font file exists in font folder. If it appear in tools folder, you can copy them to __phpjasperxml__/tcpdf/fonts. After you add the font, if you feel the font is useful may send pull request to us
 
 
 ## My PDF File Is Huge!
-If you use a font which is not inside the phpjasperxml/tcpdf/fonts, it will borrow ttf font from operating system, however add the TTF font drastically increase the pdf size. You can use refer 'Add TTF Fonts' to make phpjasperxml suppor the specific font you wish to use.
+If you use a font which is not inside the __phpjasperxml__/tcpdf/fonts, it will borrow ttf font from operating system, however add the TTF font drastically increase the pdf size. You can use refer 'Add TTF Fonts' to make phpjasperxml suppor the specific font you wish to use.
