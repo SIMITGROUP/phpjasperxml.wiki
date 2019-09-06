@@ -38,6 +38,7 @@ c. We can use php variable in print when expression too, like hide same data if 
 ## 5. Do crazy stuff when the data  specific record loaded. Example.
 SQL:
 `insert into table1 (record_id,value,phpfunction) values ('1','You lucky','emailgift()'),('2','Please try again','donothing()',('3','You die','eraseeverything()'));`
+
 PHP:
 ```
  function emailgift(){...dosomething...}
@@ -48,4 +49,4 @@ PHP:
  $PHPJasperXML->sql = $sql;  
   .... load your report ...
 ```
-When your pdf run, the record shown, then something happend. This is crazy but it can be done.
+Read field $F{phpfunction} via text field, when your pdf run, the record shown, then something happend. This is crazy but it can be done.
