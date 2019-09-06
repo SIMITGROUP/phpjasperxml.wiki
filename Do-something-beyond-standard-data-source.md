@@ -1,3 +1,5 @@
+We are php developer, why we wish to follow Java rules? There is some hack you can do and make phpjasperxml behave totally different then your imagination.
+
 ##  1. Using dynamic sql, which is not exists in jrxml file:
 ```
 $sql="SELECT * FROM table1";
@@ -49,4 +51,13 @@ PHP:
  $PHPJasperXML->sql = $sql;  
   .... load your report ...
 ```
-Read field $F{phpfunction} via text field, when your pdf run, the record shown, then something happend. This is crazy but it can be done.
+Read field $F{phpfunction} via text field, when your pdf run, the record shown, then something happend. This is crazy but it can be done. 
+
+Technically, phpjasperxml can access all kind of php possibility. However, due to compatibility with jasper syntax, phpjasperxml will replace '+' and '.' during evaluate variable. So, sometimes you may get weird result.
+
+For example:
+in jaspersoft, you define 
+`"My Name" + ": " +$F{myname}`, phpjasperxml will convert it become
+`"My Name" . ": ". $this->arraysqltable[($this->global_pointer)]["myname"]`; 
+So, sometimes if you use below syntax in your field:
+`"My Name" . ": ". $F{myname}`, it is valid syntax but we may get diffent kind of result in different scenario, that rely of $F{myname}. This is not easy to overcome cause at early stage the design we ignore java data type, and lot legacy obstacle. Technically, we still recommend follow jaspersoft syntax cause it generally accept by most of the people.
