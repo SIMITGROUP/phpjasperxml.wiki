@@ -28,7 +28,7 @@ then, in jrxml's text field. you can simply pass php function or variable such a
 4. Access data all data easily, across all rows.
 Sometimes, we may have requirement to access next row record or previous row record during we define "Print When Expression". No matter we wish to show the value in text field, or use in "Print When Expression". We can by pass Jasper Report rules via direct access into php variable in our object.<br />
 Example, <br />
-a. I wish to show first record column1: `$this->arraysqltable[0]["column1"]`<br />
-b. I wish to get last row column1 record: `$this->arraysqltable[($this->global_pointer-1)]["column1"]`<br />
-c. Dont display this column, by set this at print when expression:<br />
-`  $this->arraysqltable[($this->global_pointer-1)]["column1"] !=$this->arraysqltable[($this->global_pointer)]["column1"]`
+a. Wish to show first row, column1's value into text field, then we define this `$this->arraysqltable[0]["column1"]`<br />
+b. Wish to get previous row column1's value: `$this->arraysqltable[($this->global_pointer-1)]["column1"]`<br />
+c. We can use php variable in print when expression too, like hide same data if column value diff with previous row:<br />
+`  $this->arraysqltable[($this->global_pointer-1)]["column1"] != $this->arraysqltable[($this->global_pointer)]["column1"]`
