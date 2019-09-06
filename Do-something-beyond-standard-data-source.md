@@ -1,11 +1,11 @@
-1. Using dynamic sql, which is not exists in jrxml file:
+# 1. Using dynamic sql, which is not exists in jrxml file:
 ```
 $sql="SELECT * FROM table1";
 $PHPJasperXML->load_xml_file('file1.jrxml'); 
 $PHPJasperXML->sql = $sql;  
 ```
 
-2. Using flexible data using array:
+# 2. Using flexible data using array:
 ```
 $data=[
     ["id"=>1,"name"=>"John","age"=>30],
@@ -16,7 +16,7 @@ $PHPJasperXML->setData($data);
 ```
 If you wish to use xml, or json, then just convert it as array pattern like `$data = json_decode($jsondata,true);`. Then can use same method. If your json pattern having complex hierarchy, can refer (4).
 
-3. Use php variable/function instead of jasper report rules
+# 3. Use php variable/function instead of jasper report rules
 In text field, usually you define something as $F{column1}, that is follow Jaspersoft standard. In fact, it is very restricted and lot of time insufficient for complex case. We can do something as when necessary:
 ```
 $mycompanyname="Sim It Sdn Bhd";
@@ -27,7 +27,7 @@ function mytime(){
 ```
 then, in jrxml's text field. you can simply pass php function or variable such as `$mycompanyname` or `mytime()`, `str_replace('Sdn Bhd','S/B',$mycompanyname)`. It is very flexible but use this in your own risk, 
 
-4. Access data all data easily, across all rows.
+# 4. Access data all data easily, across all rows.
 Sometimes, we may have requirement to access next row record or previous row record during we define "Print When Expression". No matter we wish to show the value in text field, or use in "Print When Expression". We can by pass Jasper Report rules via direct access into php variable in our object.<br />
 Example, <br />
 a. Wish to show first row, column1's value into text field, then we define this `$this->arraysqltable[0]["column1"]`<br />
