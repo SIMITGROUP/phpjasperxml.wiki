@@ -14,6 +14,7 @@ $data=[
 $PHPJasperXML->load_xml_file('file1.jrxml'); 
 $PHPJasperXML->setData($data);
 ```
+If you wish to use xml, or json, then just convert it as array pattern like `$data = json_decode($jsondata,true);`. Then can use same method,
 3. Use php variable/function instead of jasper report rules
 In text field, usually you define something as $F{column1}, that is follow Jaspersoft standard. In fact, it is very restricted and lot of time insufficient for complex case. We can do something as when necessary:
 ```
