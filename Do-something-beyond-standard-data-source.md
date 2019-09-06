@@ -53,6 +53,7 @@ PHP:
 ```
 Read field $F{phpfunction} via text field, when your pdf run, the record shown, then something happend. This is crazy but it can be done. 
 
+## Others Comment
 Technically, phpjasperxml can access all kind of php possibility. However, due to compatibility with jasper syntax, phpjasperxml will replace '+' and '.' during evaluate variable. So, sometimes you may get weird result.
 
 For example:
