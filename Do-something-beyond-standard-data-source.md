@@ -61,4 +61,6 @@ in jaspersoft, you define
 `"My Name" + ": " +$F{myname}`, phpjasperxml will convert it become
 `"My Name" . ": ". $this->arraysqltable[($this->global_pointer)]["myname"]`; 
 So, sometimes if you use below syntax in your field:
-`"My Name" . ": ". $F{myname}`, it is valid syntax but we may get diffent kind of result in different scenario, that rely of $F{myname}. This is not easy to overcome cause at early stage the design we ignore java data type, and lot legacy obstacle. Technically, we still recommend follow jaspersoft syntax cause it generally accept by most of the people.
+`"My Name" . ": ". $F{myname}`, it is valid syntax but the library may suspect it shall convert to '+'. You may get different kind of result in different scenario, that rely of $F{myname}. Especially you have situation like $F{amount1}+$F{amount2}. In php hard to identified it is `amount1+amount2`, or `amount1.amount2`. So, try avoid to use '+' within report, try to do + operation within sql or outside jrxml will get most stable result.
+
+This is not something we can overcome easily cause at early stage we ignore java data type, and lot legacy obstacle. Technically, we still recommend follow jaspersoft syntax cause it generally accept by most of the people.
