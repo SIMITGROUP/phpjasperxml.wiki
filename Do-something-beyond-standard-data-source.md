@@ -27,7 +27,7 @@ function mytime(){
 }
 ...load phpjasperxml...
 ```
-then, in jrxml's text field. you can simply pass php function or variable such as 
+then, in jrxml's text field. you can simply pass php function or variable such as: <br />
 a. `$mycompanyname` <br />
 b. `mytime()` <br />
 c. `str_replace('Sdn Bhd','S/B',$mycompanyname)`<br />
