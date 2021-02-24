@@ -8,3 +8,4 @@ PHPJasperXML is not complete replacement of jaspersoft, it have some limitation.
 6. Best use case of PHPJasperXML is use for design / print document, example Invoice, Purchase Order, Service Order, and etc printable document. Short report run well and allow export excel nicely. Long report you shall use alternative report tool
 7. It only support basic variable (sum, max, min, average), it not support more customized mathematic algorithm yet (it may not difficult to improve, but we have no time to touch it).
 8. Don't user java syntax in your expression (field, print when expression and etc). `$F{field1} == $F{field2}` is working and `$F{field1}.equal($F{field2})` is not.
+9. frame, map, list is not supported and no plan to support due to structure over complex
