@@ -4,9 +4,8 @@ This page demonstrate a few pdf example generate by phpjasperxml.
 
 1. Sub-report letter head & Base64 Image as logo
 2. Background table body
-3. Draw HTML textfield (Tax table)
-4. Text Field Numbering pattern (Decimal, date)
-![Quotation](https://github.com/SIMITGROUP/phpjasperxml/blob/master/examples/images/invoice.png)
+3. Text Field Numbering pattern (Decimal, date)
+![Invoice](https://github.com/SIMITGROUP/phpjasperxml/blob/master/examples/images/invoice.png)
 
 
 
