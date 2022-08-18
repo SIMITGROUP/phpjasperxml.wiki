@@ -1,7 +1,8 @@
 Render pdf is very easy, below is the source code.
 ```php
 <?php
-include "main.php";
+require __DIR__."/vendor/autoload.php";
+
 use simitsdk\phpjasperxml\PHPJasperXML;
 $filename = __DIR__.'/sample.jrxml';
 
