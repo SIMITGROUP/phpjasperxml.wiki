@@ -14,7 +14,6 @@ $config = ['driver'=>'array','data'=>$data];
 
 $report = new PHPJasperXML();
 $report->load_xml_file($filename)    
-    ->setParameter(['subreportconnection'=>$config ])
     ->setDataSource($config)
     ->export('Pdf'); 
 ```
@@ -25,4 +24,4 @@ You shall avoid:
 3. in fact, we not recommend implement '?>' cause sometimes white space cause pdf cannot render correctly.
 4. When you include several files, ensure others file comply clause 1-3.
 
-** Refer [here](https://github.com/SIMITGROUP/phpjasperxml/blob/master/examples/databasesample.php) if you wish to get data from database
+** Refer [all .php example](https://github.com/SIMITGROUP/phpjasperxml/blob/master/examples) to know different kind of implementation
